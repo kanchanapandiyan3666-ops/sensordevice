@@ -165,11 +165,11 @@ public class MainActivity extends AppCompatActivity {
 }
 ```
 
-## OUTPUT
+## OUTPUT:
 
 <img width="463" height="686" alt="Screenshot 2026-11-27 082541" src="https://github.com/user-attachments/assets/a2f4f7fb-c3b9-47f5-bf0f-86a992a2fe96" />
 
 
 
-## RESULT
+## RESULT:
 Thus a Simple Android Application to display the avaliable sensor in android mobile devices using Sensor Manager in Android Studio is developed and executed successfully.
